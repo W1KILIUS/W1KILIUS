@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://komarev.com/ghpvc/?username=W1KILIUS&label=Sweethearts&style=for-the-badge&color=1E88E5&labelColor=071525"/>
+<img src="https://komarev.com/ghpvc/?username=W1KILIUS&label=Sweethearts&style=for-the-badge&color=000000&labelColor=000000"/>
 
 <img src="https://cdn.discordapp.com/attachments/1439579236837884029/1583492697459531998/Tak_berjudul468_20261218213054.png?ex=6b2695fe&amp;is=6b25447e&amp;hm=50ba504a5cc5f29bb153e705aefe1276b44bf6104a5786913bbec41a8988f023&amp;" width="100" align="left">
 
