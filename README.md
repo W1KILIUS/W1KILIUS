@@ -49,7 +49,7 @@
 <table>
 <tr>
 <td align="center" width="100">
-<img src="https://cdn.discordapp.com/attachments/1439579236837884029/1583492699619594250/Tak_berjudul468_20261218213311.png?ex=6b2695ff&amp;is=6b25447f&amp;hm=36cfc45c3e07ca359ef4f143c00f36de6fea1d95ff49b0a698292584eaae6e37&amp;" width="75">
+<img src="https://cdn.discordapp.com/attachments/1439579236837884029/1583492699619594250/Tak_berjudul468_20261218213311.png?ex=6b2695ff&amp;is=6b25447f&amp;hm=36cfc45c3e07ca359ef4f143c00f36de6fea1d95ff49b0a698292584eaae6e37&amp;" width="200">
 </td>
 
 <td align="center">
@@ -61,7 +61,7 @@
 </td>
 
 <td align="center" width="100">
-<img src="https://cdn.discordapp.com/attachments/1439579236837884029/1583492700198535248/Tak_berjudul468_20261218213334.png?ex=6b2695ff&amp;is=6b25447f&amp;hm=dfb2f062731db6ce52b1b36deccd16f84d8092b43c425cae5fd0291fb92fb560&amp;" width="75">
+<img src="https://cdn.discordapp.com/attachments/1439579236837884029/1583492700198535248/Tak_berjudul468_20261218213334.png?ex=6b2695ff&amp;is=6b25447f&amp;hm=dfb2f062731db6ce52b1b36deccd16f84d8092b43c425cae5fd0291fb92fb560&amp;" width="200">
 </td>
 </tr>
 </table>
