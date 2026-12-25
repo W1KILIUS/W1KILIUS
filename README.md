@@ -69,6 +69,7 @@
 - Twitter / X: [@ProbablyDumbess](https://x.com/ProbablyDumbess)
 - Pronouns.cc: [@Farewell-Letters](https://pronouns.cc/@Farewell-Letters)
 - guns.lol: [@bloodyletters_](https://guns.lol/bloodyletters_)
+- attabook: [@the-helper](https://the-helper.atabook.org/)
 ---
 
 *"Not made to follow the stars, but to find my own constellation."*
